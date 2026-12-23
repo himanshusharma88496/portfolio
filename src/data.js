@@ -27,8 +27,11 @@ export const projects = [
     features: ["User registration", "Authentication", "Pass purchasing"] },
 ];
 export const education = {
-  degree: "Bachelor of Technology (B.Tech)", branch: "Computer Science Engineering (AI & ML)",
-  college: "Your college name", years: "Academic years", graduation: "Expected graduation date",
+  degree: "Bachelor of Technology (B.Tech)",
+  branch: "Computer Science Engineering (AI & ML)",
+  college: "Sreenidhi University",
+  years: "2025 - 2029",
+  graduation: "Expected graduation: 2029",
 };
 export const achievements = []; // { title: "", detail: "" }
 export const links = ["About", "Skills", "Projects", "Education", "Achievements", "Contact"];
