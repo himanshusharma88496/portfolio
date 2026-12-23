@@ -28,9 +28,6 @@ export default function Hero() {
         <p className="typing">{typed}<span className="caret">|</span></p>
         <p>I enjoy programming, exploring artificial intelligence and building projects that solve real problems.</p>
         <div className="row">
-          {profile.resume
-            ? <a className="btn" href={profile.resume} download><Download size={18} />Download Resume</a>
-            : <button className="btn" disabled><Download size={18} />Resume coming soon</button>}
           <a className="btn ghost" href="#projects">Explore Projects<ArrowDown size={18} /></a>
         </div>
         <Socials />
